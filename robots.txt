@@ -1,0 +1,28 @@
+# robots.txt for https://www.icechococoldfair.com
+
+User-agent: *
+# Allow public pages
+Allow: /
+Allow: /index.html
+Allow: /vitexpo/
+
+# Disallow sensitive backend and admin files
+Disallow: /admin_dashboard.php
+Disallow: /admin_login.php
+Disallow: /db_connect.php
+Disallow: /get_event_data.php
+Disallow: /get_gallery.php
+Disallow: /save_registration.php
+Disallow: /setup_admin.php
+Disallow: /setup_gallery.php
+Disallow: /update_status.php
+Disallow: /verify_qr.php
+Disallow: /database.sql
+Disallow: /*.php$
+Disallow: /*.sql$
+
+# Host
+Host: www.icechococoldfair.com
+
+# Sitemap Location
+Sitemap: https://www.icechococoldfair.com/sitemap.xml
