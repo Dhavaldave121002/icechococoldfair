@@ -1,0 +1,19 @@
+{
+  "name": "icechococoldfair",
+  "version": "1.0.0",
+  "description": "Vibrant India 2026 - Ice Cream, Chocolate & Cold Drink Exhibition",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Static HTML site - no build required'",
+    "test": "echo 'No tests configured'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.10"
+  },
+  "keywords": [
+    "exhibition",
+    "vibrant-india"
+  ],
+  "author": "",
+  "license": "ISC"
+}
